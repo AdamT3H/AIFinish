@@ -17,7 +17,10 @@
     "e2e": "playwright test",
     "doctor": "tsx scripts/doctor.ts",
     "sync-skills": "tsx scripts/sync-skills.ts",
-    "log:import": "tsx scripts/transcript-to-jsonl.ts"
+    "log:import": "tsx scripts/transcript-to-jsonl.ts",
+    "analyze": "tsx src/cli/analyze.ts",
+    "gen:data": "tsx scripts/gen-data.ts",
+    "eval:baseline": "tsx evals/run-baseline.ts"
   },
   "dependencies": {
     "next": "^16.3.4",

@@ -1,0 +1,15 @@
+{
+  "vehicleId": "DEMO-001",
+  "records": [
+    { "id": "r01", "date": "2019-03-12", "odometer": 41250, "unit": "km", "source": "service", "note": "Планове ТО" },
+    { "id": "r02", "date": "2019-09-02", "odometer": 48900, "unit": "km", "source": "owner" },
+    { "id": "r03", "date": "2020-03-20", "odometer": 56120, "unit": "km", "source": "service", "note": "Заміна оливи" },
+    { "id": "r04", "date": "2020-10-05", "odometer": 6410, "unit": "km", "source": "owner" },
+    { "id": "r05", "date": "2021-04-18", "odometer": 71030, "unit": "km", "source": "inspection" },
+    { "id": "r06", "date": "2021-11-30", "odometer": 79870, "unit": "km", "source": "owner" },
+    { "id": "r07", "date": "2022-06-14", "odometer": 12, "unit": "km", "source": "service", "note": "Заміна панелі приладів після несправності. Показ старого одометра: 88150 км, новий лічильник з 0." },
+    { "id": "r08", "date": "2023-01-09", "odometer": 8740, "unit": "km", "source": "owner" },
+    { "id": "r09", "date": "2023-07-21", "odometer": 16950, "unit": "km", "source": "service" },
+    { "id": "r10", "date": "2024-02-03", "odometer": 24310, "unit": "km", "source": "inspection" }
+  ]
+}

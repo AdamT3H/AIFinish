@@ -1,0 +1,4723 @@
+{
+ "seed": 20261204,
+ "histories": [
+  {
+   "history": {
+    "vehicleId": "SYN-001",
+    "records": [
+     {
+      "id": "SYN-001-r01",
+      "date": "2018-03-20",
+      "odometer": 42848,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-001-r02",
+      "date": "2018-09-11",
+      "odometer": 46599,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-001-r03",
+      "date": "2018-12-27",
+      "odometer": 49172,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-001-r04",
+      "date": "2019-04-01",
+      "odometer": 51285,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-001-r05",
+      "date": "2019-06-13",
+      "odometer": 53180,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-001-r06",
+      "date": "2019-11-20",
+      "odometer": 26590,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-001-r07",
+      "date": "2020-03-03",
+      "odometer": 28620,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-001-r08",
+      "date": "2020-08-03",
+      "odometer": 33289,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-001-r09",
+      "date": "2021-01-21",
+      "odometer": 39305,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-001-r10",
+      "date": "2021-05-14",
+      "odometer": 42643,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-001-r11",
+      "date": "2021-08-02",
+      "odometer": 44781,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-001-r12",
+      "date": "2022-01-23",
+      "odometer": 49031,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-001-r13",
+      "date": "2022-04-09",
+      "odometer": 50684,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-001-r14",
+      "date": "2022-07-23",
+      "odometer": 54008,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-001",
+     "recordId": "SYN-001-r06",
+     "kind": "rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-002",
+    "records": [
+     {
+      "id": "SYN-002-r01",
+      "date": "2019-05-15",
+      "odometer": 3690,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-002-r02",
+      "date": "2019-09-30",
+      "odometer": 7205,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-002-r03",
+      "date": "2020-03-06",
+      "odometer": 10323,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-002-r04",
+      "date": "2020-04-18",
+      "odometer": 11524,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-002-r05",
+      "date": "2020-06-10",
+      "odometer": 12940,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-002-r06",
+      "date": "2020-09-10",
+      "odometer": 15442,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-002-r07",
+      "date": "2020-12-04",
+      "odometer": 17165,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-002-r08",
+      "date": "2021-04-24",
+      "odometer": 20473,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-002-r09",
+      "date": "2021-06-01",
+      "odometer": 21582,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-002-r10",
+      "date": "2021-07-23",
+      "odometer": 22555,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-002-r11",
+      "date": "2021-08-24",
+      "odometer": 23418,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-002-r12",
+      "date": "2022-01-05",
+      "odometer": 25957,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-002-r13",
+      "date": "2022-02-19",
+      "odometer": 26191,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-002-r14",
+      "date": "2022-07-02",
+      "odometer": 29591,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-002-r15",
+      "date": "2022-12-26",
+      "odometer": 33794,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-002-r16",
+      "date": "2023-04-17",
+      "odometer": 36602,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-002-r17",
+      "date": "2023-07-29",
+      "odometer": 39501,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-002",
+     "recordId": "SYN-002-r13",
+     "kind": "stealth_rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-003",
+    "records": [
+     {
+      "id": "SYN-003-r01",
+      "date": "2018-10-19",
+      "odometer": 67068,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-003-r02",
+      "date": "2018-11-29",
+      "odometer": 70052,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-003-r03",
+      "date": "2019-04-30",
+      "odometer": 78465,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r04",
+      "date": "2019-09-28",
+      "odometer": 88058,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r05",
+      "date": "2020-02-18",
+      "odometer": 98869,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-003-r06",
+      "date": "2020-05-20",
+      "odometer": 106100,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-003-r07",
+      "date": "2020-09-21",
+      "odometer": 114207,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r08",
+      "date": "2020-12-13",
+      "odometer": 120683,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r09",
+      "date": "2021-03-16",
+      "odometer": 125683,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r10",
+      "date": "2021-06-15",
+      "odometer": 13237,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r11",
+      "date": "2021-10-21",
+      "odometer": 138920,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-003-r12",
+      "date": "2022-03-15",
+      "odometer": 149672,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-003-r13",
+      "date": "2022-05-27",
+      "odometer": 153660,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r14",
+      "date": "2022-09-04",
+      "odometer": 159717,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-003-r15",
+      "date": "2022-10-07",
+      "odometer": 161832,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-003-r16",
+      "date": "2023-03-08",
+      "odometer": 174413,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-003-r17",
+      "date": "2023-05-20",
+      "odometer": 178369,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-003-r18",
+      "date": "2023-08-30",
+      "odometer": 185595,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-003",
+     "recordId": "SYN-003-r10",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-004",
+    "records": [
+     {
+      "id": "SYN-004-r01",
+      "date": "2018-08-27",
+      "odometer": 44040,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-004-r02",
+      "date": "2018-10-05",
+      "odometer": 46173,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-004-r03",
+      "date": "2019-03-18",
+      "odometer": 577194,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-004-r04",
+      "date": "2019-07-04",
+      "odometer": 65542,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-004-r05",
+      "date": "2019-08-19",
+      "odometer": 68420,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-004-r06",
+      "date": "2019-09-28",
+      "odometer": 71233,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-004-r07",
+      "date": "2019-12-22",
+      "odometer": 75590,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-004-r08",
+      "date": "2020-02-06",
+      "odometer": 77811,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-004-r09",
+      "date": "2020-03-12",
+      "odometer": 80004,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-004-r10",
+      "date": "2020-07-31",
+      "odometer": 90839,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-004-r11",
+      "date": "2020-12-27",
+      "odometer": 102287,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-004-r12",
+      "date": "2021-03-30",
+      "odometer": 106609,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-004-r13",
+      "date": "2021-09-11",
+      "odometer": 114433,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-004",
+     "recordId": "SYN-004-r03",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-005",
+    "records": [
+     {
+      "id": "SYN-005-r01",
+      "date": "2017-11-23",
+      "odometer": 45603,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-005-r02",
+      "date": "2017-12-23",
+      "odometer": 46592,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-005-r03",
+      "date": "2018-04-02",
+      "odometer": 50728,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-005-r04",
+      "date": "2018-05-10",
+      "odometer": 52482,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-005-r05",
+      "date": "2018-09-20",
+      "odometer": 56180,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-005-r06",
+      "date": "2018-12-03",
+      "odometer": 59509,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-005-r07",
+      "date": "2019-02-25",
+      "odometer": 61922,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-005-r08",
+      "date": "2019-04-06",
+      "odometer": 63522,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-005-r09",
+      "date": "2019-06-06",
+      "odometer": 65375,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-005-r10",
+      "date": "2019-09-10",
+      "odometer": 68544,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-005-r11",
+      "date": "2019-11-10",
+      "odometer": 70177,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-005-r12",
+      "date": "2020-02-18",
+      "odometer": 73474,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-005-r13",
+      "date": "2020-05-04",
+      "odometer": 76991,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-005-r14",
+      "date": "2020-10-13",
+      "odometer": 84754,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-005-r15",
+      "date": "2021-03-24",
+      "odometer": 55580,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-005-r16",
+      "date": "2021-08-05",
+      "odometer": 95147,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-005",
+     "recordId": "SYN-005-r15",
+     "kind": "unit_mismatch",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-006",
+    "records": [
+     {
+      "id": "SYN-006-r01",
+      "date": "2019-12-12",
+      "odometer": 20039,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-006-r02",
+      "date": "2020-04-01",
+      "odometer": 23485,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-006-r03",
+      "date": "2020-07-21",
+      "odometer": 27190,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-006-r04",
+      "date": "2021-01-10",
+      "odometer": 33043,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-006-r05",
+      "date": "2021-06-10",
+      "odometer": 10,
+      "unit": "km",
+      "source": "service",
+      "note": "Заміна панелі приладів. Показ старого одометра перед заміною: 33101 км, новий лічильник з 0."
+     },
+     {
+      "id": "SYN-006-r06",
+      "date": "2021-08-17",
+      "odometer": 2035,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-006-r07",
+      "date": "2022-01-21",
+      "odometer": 7291,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-006-r08",
+      "date": "2022-06-10",
+      "odometer": 11386,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-006-r09",
+      "date": "2022-07-17",
+      "odometer": 12923,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-006-r10",
+      "date": "2022-10-19",
+      "odometer": 16455,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-006",
+     "recordId": "SYN-006-r05",
+     "kind": "odometer_replaced",
+     "anomaly": false
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-007",
+    "records": [
+     {
+      "id": "SYN-007-r01",
+      "date": "2019-11-04",
+      "odometer": 36262,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-007-r02",
+      "date": "2020-03-01",
+      "odometer": 42155,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-007-r03",
+      "date": "2021-03-27",
+      "odometer": 42579,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-007-r04",
+      "date": "2021-09-11",
+      "odometer": 49983,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-007-r05",
+      "date": "2022-02-26",
+      "odometer": 58539,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-007-r06",
+      "date": "2022-04-27",
+      "odometer": 60490,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-007-r07",
+      "date": "2022-07-11",
+      "odometer": 64065,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-007-r08",
+      "date": "2023-01-05",
+      "odometer": 73088,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-007-r09",
+      "date": "2023-02-19",
+      "odometer": 743555,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-007-r10",
+      "date": "2023-06-14",
+      "odometer": 79765,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-007-r11",
+      "date": "2023-10-12",
+      "odometer": 85520,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-007-r12",
+      "date": "2023-11-24",
+      "odometer": 86866,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-007-r13",
+      "date": "2024-05-16",
+      "odometer": 94836,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-007-r14",
+      "date": "2024-08-26",
+      "odometer": 97747,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-007-r15",
+      "date": "2025-01-11",
+      "odometer": 103340,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-007",
+     "recordId": "SYN-007-r03",
+     "kind": "long_gap",
+     "anomaly": false
+    },
+    {
+     "vehicleId": "SYN-007",
+     "recordId": "SYN-007-r09",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-008",
+    "records": [
+     {
+      "id": "SYN-008-r01",
+      "date": "2018-03-02",
+      "odometer": 53735,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-008-r02",
+      "date": "2018-06-18",
+      "odometer": 57694,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-008-r03",
+      "date": "2018-08-27",
+      "odometer": 60435,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-008-r04",
+      "date": "2018-11-04",
+      "odometer": 62931,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-008-r05",
+      "date": "2019-03-19",
+      "odometer": 67716,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-008-r06",
+      "date": "2019-07-14",
+      "odometer": 70517,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-008-r07",
+      "date": "2019-08-23",
+      "odometer": 71592,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-008-r08",
+      "date": "2020-02-09",
+      "odometer": 75928,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-008-r09",
+      "date": "2020-05-31",
+      "odometer": 80552,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-008-r10",
+      "date": "2020-11-02",
+      "odometer": 86372,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-008-r11",
+      "date": "2021-04-21",
+      "odometer": 91488,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-008-r12",
+      "date": "2021-07-12",
+      "odometer": 94248,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-008-r13",
+      "date": "2021-09-18",
+      "odometer": 96848,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-008-r14",
+      "date": "2022-01-11",
+      "odometer": 100253,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-008-r15",
+      "date": "2022-05-10",
+      "odometer": 105144,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-008-r16",
+      "date": "2022-10-29",
+      "odometer": 110186,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-008-r17",
+      "date": "2023-04-25",
+      "odometer": 114497,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": []
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-009",
+    "records": [
+     {
+      "id": "SYN-009-r01",
+      "date": "2016-12-13",
+      "odometer": 39109,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r02",
+      "date": "2017-04-16",
+      "odometer": 45216,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-009-r03",
+      "date": "2017-06-14",
+      "odometer": 47793,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r04",
+      "date": "2017-09-26",
+      "odometer": 52188,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r05",
+      "date": "2017-10-28",
+      "odometer": 53676,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-009-r06",
+      "date": "2018-01-12",
+      "odometer": 57414,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r07",
+      "date": "2018-07-11",
+      "odometer": 65534,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r08",
+      "date": "2019-01-01",
+      "odometer": 69051,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-009-r09",
+      "date": "2019-03-09",
+      "odometer": 73537,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r10",
+      "date": "2019-05-08",
+      "odometer": 775777,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r11",
+      "date": "2019-08-30",
+      "odometer": 85234,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-009-r12",
+      "date": "2019-11-15",
+      "odometer": 89276,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-009",
+     "recordId": "SYN-009-r08",
+     "kind": "stealth_rollback",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-009",
+     "recordId": "SYN-009-r10",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-010",
+    "records": [
+     {
+      "id": "SYN-010-r01",
+      "date": "2017-06-30",
+      "odometer": 39273,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-010-r02",
+      "date": "2017-09-30",
+      "odometer": 41691,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-010-r03",
+      "date": "2018-02-12",
+      "odometer": 45376,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-010-r04",
+      "date": "2018-07-09",
+      "odometer": 49909,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-010-r05",
+      "date": "2018-12-20",
+      "odometer": 55826,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-010-r06",
+      "date": "2019-02-26",
+      "odometer": 58512,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-010-r07",
+      "date": "2019-05-16",
+      "odometer": 60660,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-010-r08",
+      "date": "2019-07-09",
+      "odometer": 62587,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-010-r09",
+      "date": "2019-12-09",
+      "odometer": 66635,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-010-r10",
+      "date": "2020-03-25",
+      "odometer": 69776,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-010-r11",
+      "date": "2020-07-18",
+      "odometer": 74292,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-010-r12",
+      "date": "2020-12-21",
+      "odometer": 79129,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-010-r13",
+      "date": "2021-04-07",
+      "odometer": 8989,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-010-r14",
+      "date": "2021-05-09",
+      "odometer": 83905,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-010",
+     "recordId": "SYN-010-r13",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-011",
+    "records": [
+     {
+      "id": "SYN-011-r01",
+      "date": "2020-10-07",
+      "odometer": 59241,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-011-r02",
+      "date": "2020-11-29",
+      "odometer": 62279,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-011-r03",
+      "date": "2021-01-23",
+      "odometer": 65962,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-011-r04",
+      "date": "2021-03-28",
+      "odometer": 70491,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-011-r05",
+      "date": "2021-08-15",
+      "odometer": 809118,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-011-r06",
+      "date": "2022-01-20",
+      "odometer": 93837,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-011-r07",
+      "date": "2022-03-21",
+      "odometer": 98240,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-011-r08",
+      "date": "2022-06-26",
+      "odometer": 103693,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-011-r09",
+      "date": "2022-09-16",
+      "odometer": 108307,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-011-r10",
+      "date": "2022-12-17",
+      "odometer": 115754,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-011-r11",
+      "date": "2023-02-21",
+      "odometer": 119422,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-011-r12",
+      "date": "2023-05-31",
+      "odometer": 126123,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-011-r13",
+      "date": "2023-10-24",
+      "odometer": 132909,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-011-r14",
+      "date": "2024-01-16",
+      "odometer": 139438,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-011-r15",
+      "date": "2024-03-06",
+      "odometer": 142856,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-011-r16",
+      "date": "2024-06-23",
+      "odometer": 148533,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-011-r17",
+      "date": "2024-10-28",
+      "odometer": 157549,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-011",
+     "recordId": "SYN-011-r05",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-012",
+    "records": [
+     {
+      "id": "SYN-012-r01",
+      "date": "2018-06-21",
+      "odometer": 51938,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-012-r02",
+      "date": "2018-08-29",
+      "odometer": 55370,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-012-r03",
+      "date": "2019-01-22",
+      "odometer": 62801,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-012-r04",
+      "date": "2019-02-27",
+      "odometer": 64084,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-012-r05",
+      "date": "2019-05-11",
+      "odometer": 67172,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-012-r06",
+      "date": "2019-10-15",
+      "odometer": 45954,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-012-r07",
+      "date": "2020-04-07",
+      "odometer": 82997,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-012-r08",
+      "date": "2020-07-05",
+      "odometer": 86577,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-012-r09",
+      "date": "2020-10-11",
+      "odometer": 91784,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-012-r10",
+      "date": "2020-11-22",
+      "odometer": 937788,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-012-r11",
+      "date": "2021-01-23",
+      "odometer": 96586,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-012-r12",
+      "date": "2021-07-12",
+      "odometer": 103049,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-012-r13",
+      "date": "2021-11-29",
+      "odometer": 108986,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-012",
+     "recordId": "SYN-012-r06",
+     "kind": "unit_mismatch",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-012",
+     "recordId": "SYN-012-r10",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-013",
+    "records": [
+     {
+      "id": "SYN-013-r01",
+      "date": "2020-10-10",
+      "odometer": 43207,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-013-r02",
+      "date": "2021-02-01",
+      "odometer": 50878,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-013-r03",
+      "date": "2021-04-20",
+      "odometer": 54685,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-013-r04",
+      "date": "2021-06-18",
+      "odometer": 57139,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-013-r05",
+      "date": "2021-07-29",
+      "odometer": 58856,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-013-r06",
+      "date": "2021-10-11",
+      "odometer": 64488,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-013-r07",
+      "date": "2022-02-07",
+      "odometer": 72487,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-013-r08",
+      "date": "2022-06-13",
+      "odometer": 81706,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-013-r09",
+      "date": "2022-09-15",
+      "odometer": 88333,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-013-r10",
+      "date": "2022-10-29",
+      "odometer": 39,
+      "unit": "km",
+      "source": "service",
+      "note": "Заміна панелі приладів. Показ старого одометра перед заміною: 88629 км, новий лічильник з 0."
+     },
+     {
+      "id": "SYN-013-r11",
+      "date": "2023-03-30",
+      "odometer": 9956,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-013-r12",
+      "date": "2023-07-10",
+      "odometer": 17483,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-013-r13",
+      "date": "2023-11-29",
+      "odometer": 25100,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-013-r14",
+      "date": "2024-04-22",
+      "odometer": 31982,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-013-r15",
+      "date": "2024-08-20",
+      "odometer": 37444,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-013-r16",
+      "date": "2025-02-09",
+      "odometer": 45136,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-013",
+     "recordId": "SYN-013-r10",
+     "kind": "odometer_replaced",
+     "anomaly": false
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-014",
+    "records": [
+     {
+      "id": "SYN-014-r01",
+      "date": "2017-03-25",
+      "odometer": 29923,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-014-r02",
+      "date": "2017-07-26",
+      "odometer": 33245,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-014-r03",
+      "date": "2017-11-27",
+      "odometer": 36977,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-014-r04",
+      "date": "2018-02-22",
+      "odometer": 40045,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-014-r05",
+      "date": "2018-05-29",
+      "odometer": 42319,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-014-r06",
+      "date": "2018-09-28",
+      "odometer": 45238,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-014-r07",
+      "date": "2019-12-08",
+      "odometer": 45645,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-014-r08",
+      "date": "2020-04-27",
+      "odometer": 50417,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-014-r09",
+      "date": "2020-09-07",
+      "odometer": 55328,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-014-r10",
+      "date": "2021-03-05",
+      "odometer": 62012,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-014-r11",
+      "date": "2021-06-29",
+      "odometer": 65738,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-014-r12",
+      "date": "2021-09-23",
+      "odometer": 67549,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-014-r13",
+      "date": "2021-11-22",
+      "odometer": 69205,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-014-r14",
+      "date": "2022-02-15",
+      "odometer": 71540,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-014-r15",
+      "date": "2022-06-18",
+      "odometer": 75000,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-014-r16",
+      "date": "2022-12-03",
+      "odometer": 79111,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-014",
+     "recordId": "SYN-014-r07",
+     "kind": "long_gap",
+     "anomaly": false
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-015",
+    "records": [
+     {
+      "id": "SYN-015-r01",
+      "date": "2020-05-18",
+      "odometer": 43053,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-015-r02",
+      "date": "2020-08-31",
+      "odometer": 46794,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-015-r03",
+      "date": "2021-01-23",
+      "odometer": 53091,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-015-r04",
+      "date": "2021-04-14",
+      "odometer": 56036,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-015-r05",
+      "date": "2021-06-28",
+      "odometer": 59217,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-015-r06",
+      "date": "2021-08-16",
+      "odometer": 61495,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-015-r07",
+      "date": "2022-01-13",
+      "odometer": 30748,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-015-r08",
+      "date": "2022-02-28",
+      "odometer": 33020,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-015-r09",
+      "date": "2022-07-28",
+      "odometer": 39569,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-015-r10",
+      "date": "2022-12-11",
+      "odometer": 46259,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-015-r11",
+      "date": "2023-02-03",
+      "odometer": 48784,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-015-r12",
+      "date": "2023-07-21",
+      "odometer": 56720,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-015-r13",
+      "date": "2023-12-15",
+      "odometer": 61261,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-015-r14",
+      "date": "2024-05-14",
+      "odometer": 68122,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-015",
+     "recordId": "SYN-015-r07",
+     "kind": "rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-016",
+    "records": [
+     {
+      "id": "SYN-016-r01",
+      "date": "2019-08-20",
+      "odometer": 16217,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-016-r02",
+      "date": "2019-10-29",
+      "odometer": 19198,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-016-r03",
+      "date": "2020-02-24",
+      "odometer": 23326,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-016-r04",
+      "date": "2020-07-11",
+      "odometer": 28861,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-016-r05",
+      "date": "2020-10-19",
+      "odometer": 32956,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-016-r06",
+      "date": "2021-04-07",
+      "odometer": 40503,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-016-r07",
+      "date": "2021-09-07",
+      "odometer": 44469,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-016-r08",
+      "date": "2021-11-18",
+      "odometer": 46999,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-016-r09",
+      "date": "2022-03-08",
+      "odometer": 52031,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-016-r10",
+      "date": "2022-06-16",
+      "odometer": 54906,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-016-r11",
+      "date": "2022-08-11",
+      "odometer": 57432,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-016-r12",
+      "date": "2022-12-31",
+      "odometer": 61509,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-016-r13",
+      "date": "2023-02-15",
+      "odometer": 63402,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-016-r14",
+      "date": "2023-05-31",
+      "odometer": 66730,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-016-r15",
+      "date": "2023-11-25",
+      "odometer": 72350,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-016-r16",
+      "date": "2024-03-11",
+      "odometer": 75864,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-016-r17",
+      "date": "2024-04-14",
+      "odometer": 77020,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-016-r18",
+      "date": "2024-07-19",
+      "odometer": 80222,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     }
+    ]
+   },
+   "labels": []
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-017",
+    "records": [
+     {
+      "id": "SYN-017-r01",
+      "date": "2018-03-29",
+      "odometer": 64044,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-017-r02",
+      "date": "2018-07-03",
+      "odometer": 69310,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-017-r03",
+      "date": "2018-12-01",
+      "odometer": 78065,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-017-r04",
+      "date": "2019-01-23",
+      "odometer": 50332,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-017-r05",
+      "date": "2019-04-12",
+      "odometer": 85766,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-017-r06",
+      "date": "2019-10-02",
+      "odometer": 97243,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-017-r07",
+      "date": "2019-11-01",
+      "odometer": 98459,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-017-r08",
+      "date": "2019-12-18",
+      "odometer": 101600,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-017-r09",
+      "date": "2020-05-17",
+      "odometer": 11568,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-017-r10",
+      "date": "2020-10-11",
+      "odometer": 118713,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-017",
+     "recordId": "SYN-017-r04",
+     "kind": "unit_mismatch",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-017",
+     "recordId": "SYN-017-r09",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-018",
+    "records": [
+     {
+      "id": "SYN-018-r01",
+      "date": "2017-12-14",
+      "odometer": 10649,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-018-r02",
+      "date": "2018-05-20",
+      "odometer": 19442,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-018-r03",
+      "date": "2018-09-15",
+      "odometer": 25331,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-018-r04",
+      "date": "2018-12-06",
+      "odometer": 29043,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-018-r05",
+      "date": "2019-01-24",
+      "odometer": 314497,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-018-r06",
+      "date": "2019-07-05",
+      "odometer": 36541,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-018-r07",
+      "date": "2019-09-17",
+      "odometer": 40163,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-018-r08",
+      "date": "2020-02-07",
+      "odometer": 47623,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-018-r09",
+      "date": "2020-05-07",
+      "odometer": 51812,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-018-r10",
+      "date": "2020-10-12",
+      "odometer": 57838,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-018-r11",
+      "date": "2021-03-07",
+      "odometer": 623384,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-018-r12",
+      "date": "2021-07-16",
+      "odometer": 67085,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-018-r13",
+      "date": "2021-09-29",
+      "odometer": 69785,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-018-r14",
+      "date": "2022-03-21",
+      "odometer": 77146,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-018",
+     "recordId": "SYN-018-r05",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-018",
+     "recordId": "SYN-018-r11",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-019",
+    "records": [
+     {
+      "id": "SYN-019-r01",
+      "date": "2018-11-01",
+      "odometer": 419,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-019-r02",
+      "date": "2019-04-10",
+      "odometer": 6968,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-019-r03",
+      "date": "2019-07-19",
+      "odometer": 14274,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r04",
+      "date": "2019-10-21",
+      "odometer": 12355,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r05",
+      "date": "2020-03-21",
+      "odometer": 31024,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r06",
+      "date": "2020-08-17",
+      "odometer": 40307,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r07",
+      "date": "2020-11-19",
+      "odometer": 45298,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r08",
+      "date": "2021-01-20",
+      "odometer": 49799,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r09",
+      "date": "2021-03-12",
+      "odometer": 53447,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r10",
+      "date": "2021-07-16",
+      "odometer": 59819,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r11",
+      "date": "2021-08-20",
+      "odometer": 61609,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-019-r12",
+      "date": "2021-12-10",
+      "odometer": 67945,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-019-r13",
+      "date": "2022-03-14",
+      "odometer": 74039,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-019-r14",
+      "date": "2022-04-26",
+      "odometer": 76753,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-019-r15",
+      "date": "2022-08-06",
+      "odometer": 83531,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-019-r16",
+      "date": "2022-12-15",
+      "odometer": 91052,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-019-r17",
+      "date": "2023-03-19",
+      "odometer": 96960,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-019",
+     "recordId": "SYN-019-r04",
+     "kind": "unit_mismatch",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-020",
+    "records": [
+     {
+      "id": "SYN-020-r01",
+      "date": "2017-08-24",
+      "odometer": 63371,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-020-r02",
+      "date": "2018-01-19",
+      "odometer": 67135,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-020-r03",
+      "date": "2018-04-01",
+      "odometer": 69502,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-020-r04",
+      "date": "2018-08-28",
+      "odometer": 29,
+      "unit": "km",
+      "source": "service",
+      "note": "Заміна панелі приладів. Показ старого одометра перед заміною: 69675 км, новий лічильник з 0."
+     },
+     {
+      "id": "SYN-020-r05",
+      "date": "2019-02-19",
+      "odometer": 3928,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-020-r06",
+      "date": "2019-05-08",
+      "odometer": 5693,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-020-r07",
+      "date": "2019-09-30",
+      "odometer": 10639,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-020-r08",
+      "date": "2019-12-30",
+      "odometer": 13044,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-020-r09",
+      "date": "2020-04-17",
+      "odometer": 16086,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-020-r10",
+      "date": "2020-09-10",
+      "odometer": 20515,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-020",
+     "recordId": "SYN-020-r04",
+     "kind": "odometer_replaced",
+     "anomaly": false
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-021",
+    "records": [
+     {
+      "id": "SYN-021-r01",
+      "date": "2017-06-29",
+      "odometer": 14576,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-021-r02",
+      "date": "2017-08-06",
+      "odometer": 15562,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-021-r03",
+      "date": "2017-11-23",
+      "odometer": 18983,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-021-r04",
+      "date": "2018-11-25",
+      "odometer": 19531,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-021-r05",
+      "date": "2019-05-01",
+      "odometer": 24139,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-021-r06",
+      "date": "2019-06-26",
+      "odometer": 25856,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-021-r07",
+      "date": "2019-11-16",
+      "odometer": 31386,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-021-r08",
+      "date": "2019-12-17",
+      "odometer": 32212,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-021-r09",
+      "date": "2020-02-17",
+      "odometer": 33728,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-021-r10",
+      "date": "2020-05-29",
+      "odometer": 36865,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-021-r11",
+      "date": "2020-07-09",
+      "odometer": 38103,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-021-r12",
+      "date": "2020-10-08",
+      "odometer": 40898,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-021-r13",
+      "date": "2020-12-18",
+      "odometer": 42456,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-021-r14",
+      "date": "2021-04-27",
+      "odometer": 45855,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-021-r15",
+      "date": "2021-10-05",
+      "odometer": 49813,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-021",
+     "recordId": "SYN-021-r04",
+     "kind": "long_gap",
+     "anomaly": false
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-022",
+    "records": [
+     {
+      "id": "SYN-022-r01",
+      "date": "2020-12-06",
+      "odometer": 27323,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-022-r02",
+      "date": "2021-05-10",
+      "odometer": 32578,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-022-r03",
+      "date": "2021-07-23",
+      "odometer": 35540,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-022-r04",
+      "date": "2021-11-10",
+      "odometer": 39720,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-022-r05",
+      "date": "2022-02-04",
+      "odometer": 19860,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-022-r06",
+      "date": "2022-03-29",
+      "odometer": 22067,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-022-r07",
+      "date": "2022-05-24",
+      "odometer": 23431,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-022-r08",
+      "date": "2022-07-05",
+      "odometer": 24889,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-022-r09",
+      "date": "2022-12-15",
+      "odometer": 31744,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-022-r10",
+      "date": "2023-05-18",
+      "odometer": 37870,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-022",
+     "recordId": "SYN-022-r05",
+     "kind": "rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-023",
+    "records": [
+     {
+      "id": "SYN-023-r01",
+      "date": "2016-11-10",
+      "odometer": 16114,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-023-r02",
+      "date": "2017-02-03",
+      "odometer": 21231,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-023-r03",
+      "date": "2017-05-07",
+      "odometer": 26126,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-023-r04",
+      "date": "2017-09-17",
+      "odometer": 33127,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-023-r05",
+      "date": "2018-01-17",
+      "odometer": 41213,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-023-r06",
+      "date": "2018-06-09",
+      "odometer": 42893,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-023-r07",
+      "date": "2018-10-06",
+      "odometer": 48692,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-023-r08",
+      "date": "2018-11-08",
+      "odometer": 50746,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-023-r09",
+      "date": "2019-01-11",
+      "odometer": 55073,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-023-r10",
+      "date": "2019-02-24",
+      "odometer": 58068,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-023-r11",
+      "date": "2019-04-29",
+      "odometer": 60994,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-023-r12",
+      "date": "2019-08-01",
+      "odometer": 65709,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-023-r13",
+      "date": "2020-01-21",
+      "odometer": 7642,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-023-r14",
+      "date": "2020-05-23",
+      "odometer": 82706,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-023",
+     "recordId": "SYN-023-r06",
+     "kind": "stealth_rollback",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-023",
+     "recordId": "SYN-023-r13",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-024",
+    "records": [
+     {
+      "id": "SYN-024-r01",
+      "date": "2018-01-09",
+      "odometer": 61610,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-024-r02",
+      "date": "2018-02-22",
+      "odometer": 64783,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-024-r03",
+      "date": "2018-06-23",
+      "odometer": 72395,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-024-r04",
+      "date": "2018-09-17",
+      "odometer": 76865,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-024-r05",
+      "date": "2019-03-10",
+      "odometer": 87303,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-024-r06",
+      "date": "2019-08-09",
+      "odometer": 93894,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-024-r07",
+      "date": "2019-10-03",
+      "odometer": 96331,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-024-r08",
+      "date": "2020-01-26",
+      "odometer": 102670,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-024-r09",
+      "date": "2020-06-30",
+      "odometer": 114427,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-024-r10",
+      "date": "2020-11-30",
+      "odometer": 122408,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-024-r11",
+      "date": "2021-05-07",
+      "odometer": 131986,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-024-r12",
+      "date": "2021-07-16",
+      "odometer": 137299,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-024-r13",
+      "date": "2021-10-26",
+      "odometer": 141651,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-024-r14",
+      "date": "2021-12-26",
+      "odometer": 145594,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": []
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-025",
+    "records": [
+     {
+      "id": "SYN-025-r01",
+      "date": "2018-02-24",
+      "odometer": 33827,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r02",
+      "date": "2018-04-19",
+      "odometer": 36033,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-025-r03",
+      "date": "2018-09-15",
+      "odometer": 43012,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r04",
+      "date": "2018-11-12",
+      "odometer": 45869,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r05",
+      "date": "2019-01-23",
+      "odometer": 49742,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r06",
+      "date": "2019-04-12",
+      "odometer": 522983,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r07",
+      "date": "2019-09-03",
+      "odometer": 61952,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-025-r08",
+      "date": "2019-10-09",
+      "odometer": 63594,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r09",
+      "date": "2020-03-09",
+      "odometer": 70275,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r10",
+      "date": "2020-08-31",
+      "odometer": 76671,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-025-r11",
+      "date": "2020-12-12",
+      "odometer": 80804,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-025-r12",
+      "date": "2021-01-17",
+      "odometer": 82212,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-025-r13",
+      "date": "2021-03-18",
+      "odometer": 85860,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-025",
+     "recordId": "SYN-025-r06",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-026",
+    "records": [
+     {
+      "id": "SYN-026-r01",
+      "date": "2016-03-22",
+      "odometer": 35406,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-026-r02",
+      "date": "2016-05-27",
+      "odometer": 39964,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-026-r03",
+      "date": "2016-11-11",
+      "odometer": 47038,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-026-r04",
+      "date": "2017-04-27",
+      "odometer": 34561,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r05",
+      "date": "2017-06-22",
+      "odometer": 58438,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r06",
+      "date": "2017-09-27",
+      "odometer": 63958,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-026-r07",
+      "date": "2017-10-27",
+      "odometer": 65333,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r08",
+      "date": "2017-11-26",
+      "odometer": 66883,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r09",
+      "date": "2018-01-05",
+      "odometer": 69026,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r10",
+      "date": "2018-02-22",
+      "odometer": 72261,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-026-r11",
+      "date": "2018-05-04",
+      "odometer": 76296,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r12",
+      "date": "2018-07-31",
+      "odometer": 80290,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r13",
+      "date": "2018-12-15",
+      "odometer": 8997,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-026-r14",
+      "date": "2019-02-01",
+      "odometer": 92137,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-026",
+     "recordId": "SYN-026-r04",
+     "kind": "unit_mismatch",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-026",
+     "recordId": "SYN-026-r13",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-027",
+    "records": [
+     {
+      "id": "SYN-027-r01",
+      "date": "2020-10-27",
+      "odometer": 64590,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-027-r02",
+      "date": "2021-04-09",
+      "odometer": 69497,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-027-r03",
+      "date": "2021-08-15",
+      "odometer": 72674,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-027-r04",
+      "date": "2021-11-28",
+      "odometer": 75945,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-027-r05",
+      "date": "2022-02-18",
+      "odometer": 15,
+      "unit": "km",
+      "source": "service",
+      "note": "Заміна панелі приладів. Показ старого одометра перед заміною: 76098 км, новий лічильник з 0."
+     },
+     {
+      "id": "SYN-027-r06",
+      "date": "2022-03-31",
+      "odometer": 1276,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-027-r07",
+      "date": "2022-07-25",
+      "odometer": 3265,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-027-r08",
+      "date": "2022-11-03",
+      "odometer": 5260,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-027-r09",
+      "date": "2022-12-07",
+      "odometer": 6032,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-027-r10",
+      "date": "2023-02-23",
+      "odometer": 8157,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-027-r11",
+      "date": "2023-07-22",
+      "odometer": 10776,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-027-r12",
+      "date": "2023-09-26",
+      "odometer": 12651,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-027-r13",
+      "date": "2024-02-18",
+      "odometer": 15438,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-027-r14",
+      "date": "2024-07-12",
+      "odometer": 19011,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-027-r15",
+      "date": "2024-09-12",
+      "odometer": 20297,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-027-r16",
+      "date": "2025-02-15",
+      "odometer": 24076,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-027",
+     "recordId": "SYN-027-r05",
+     "kind": "odometer_replaced",
+     "anomaly": false
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-028",
+    "records": [
+     {
+      "id": "SYN-028-r01",
+      "date": "2019-12-08",
+      "odometer": 10952,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-028-r02",
+      "date": "2020-03-28",
+      "odometer": 18616,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-028-r03",
+      "date": "2020-08-10",
+      "odometer": 28011,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-028-r04",
+      "date": "2021-10-11",
+      "odometer": 28683,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-028-r05",
+      "date": "2021-12-06",
+      "odometer": 31339,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-028-r06",
+      "date": "2022-04-22",
+      "odometer": 36866,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-028-r07",
+      "date": "2022-06-12",
+      "odometer": 39859,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-028-r08",
+      "date": "2022-11-15",
+      "odometer": 46874,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-028-r09",
+      "date": "2023-01-15",
+      "odometer": 50605,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-028-r10",
+      "date": "2023-04-01",
+      "odometer": 55456,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-028-r11",
+      "date": "2023-05-22",
+      "odometer": 58824,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-028-r12",
+      "date": "2023-08-01",
+      "odometer": 61833,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-028-r13",
+      "date": "2023-09-07",
+      "odometer": 6431,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-028-r14",
+      "date": "2023-12-18",
+      "odometer": 71299,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-028-r15",
+      "date": "2024-05-01",
+      "odometer": 77118,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-028-r16",
+      "date": "2024-06-09",
+      "odometer": 79265,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-028",
+     "recordId": "SYN-028-r04",
+     "kind": "long_gap",
+     "anomaly": false
+    },
+    {
+     "vehicleId": "SYN-028",
+     "recordId": "SYN-028-r13",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-029",
+    "records": [
+     {
+      "id": "SYN-029-r01",
+      "date": "2020-07-14",
+      "odometer": 44008,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-029-r02",
+      "date": "2020-12-03",
+      "odometer": 48213,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-029-r03",
+      "date": "2021-04-24",
+      "odometer": 51377,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-029-r04",
+      "date": "2021-08-16",
+      "odometer": 54051,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-029-r05",
+      "date": "2022-01-03",
+      "odometer": 57269,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-029-r06",
+      "date": "2022-03-16",
+      "odometer": 59682,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-029-r07",
+      "date": "2022-05-27",
+      "odometer": 61375,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-029-r08",
+      "date": "2022-09-27",
+      "odometer": 64250,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-029-r09",
+      "date": "2023-01-08",
+      "odometer": 32125,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-029-r10",
+      "date": "2023-04-17",
+      "odometer": 34245,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-029-r11",
+      "date": "2023-10-12",
+      "odometer": 38119,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-029-r12",
+      "date": "2024-02-04",
+      "odometer": 41160,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-029-r13",
+      "date": "2024-03-16",
+      "odometer": 42118,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-029-r14",
+      "date": "2024-09-01",
+      "odometer": 46294,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-029-r15",
+      "date": "2024-11-05",
+      "odometer": 48234,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-029-r16",
+      "date": "2024-12-06",
+      "odometer": 49017,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-029-r17",
+      "date": "2025-05-04",
+      "odometer": 53078,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-029",
+     "recordId": "SYN-029-r09",
+     "kind": "rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-030",
+    "records": [
+     {
+      "id": "SYN-030-r01",
+      "date": "2017-01-26",
+      "odometer": 42989,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-030-r02",
+      "date": "2017-07-01",
+      "odometer": 46750,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-030-r03",
+      "date": "2017-12-04",
+      "odometer": 50606,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-030-r04",
+      "date": "2018-05-10",
+      "odometer": 54655,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-030-r05",
+      "date": "2018-06-30",
+      "odometer": 56147,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-030-r06",
+      "date": "2018-11-24",
+      "odometer": 59995,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-030-r07",
+      "date": "2019-02-19",
+      "odometer": 62741,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-030-r08",
+      "date": "2019-06-20",
+      "odometer": 65161,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-030-r09",
+      "date": "2019-10-12",
+      "odometer": 6763,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-030-r10",
+      "date": "2019-12-23",
+      "odometer": 69496,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-030-r11",
+      "date": "2020-02-24",
+      "odometer": 69758,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-030-r12",
+      "date": "2020-06-16",
+      "odometer": 73761,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-030-r13",
+      "date": "2020-11-17",
+      "odometer": 77527,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-030-r14",
+      "date": "2021-03-24",
+      "odometer": 81126,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-030",
+     "recordId": "SYN-030-r09",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-030",
+     "recordId": "SYN-030-r11",
+     "kind": "stealth_rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-031",
+    "records": [
+     {
+      "id": "SYN-031-r01",
+      "date": "2016-09-24",
+      "odometer": 59707,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-031-r02",
+      "date": "2016-12-17",
+      "odometer": 64345,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r03",
+      "date": "2017-03-18",
+      "odometer": 68090,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r04",
+      "date": "2017-06-22",
+      "odometer": 73906,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-031-r05",
+      "date": "2017-08-17",
+      "odometer": 7173,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r06",
+      "date": "2017-10-12",
+      "odometer": 79173,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r07",
+      "date": "2018-02-07",
+      "odometer": 85924,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r08",
+      "date": "2018-06-05",
+      "odometer": 91442,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-031-r09",
+      "date": "2018-07-06",
+      "odometer": 93099,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-031-r10",
+      "date": "2018-09-24",
+      "odometer": 97637,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r11",
+      "date": "2019-02-05",
+      "odometer": 104410,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r12",
+      "date": "2019-03-12",
+      "odometer": 105952,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-031-r13",
+      "date": "2019-07-10",
+      "odometer": 112457,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r14",
+      "date": "2019-11-25",
+      "odometer": 120010,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-031-r15",
+      "date": "2020-05-02",
+      "odometer": 126779,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-031-r16",
+      "date": "2020-10-01",
+      "odometer": 132554,
+      "unit": "km",
+      "source": "service"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-031",
+     "recordId": "SYN-031-r05",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-032",
+    "records": [
+     {
+      "id": "SYN-032-r01",
+      "date": "2018-02-23",
+      "odometer": 37502,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-032-r02",
+      "date": "2018-08-15",
+      "odometer": 44265,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-032-r03",
+      "date": "2019-01-17",
+      "odometer": 50560,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-032-r04",
+      "date": "2019-06-26",
+      "odometer": 56715,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-032-r05",
+      "date": "2019-11-10",
+      "odometer": 63684,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-032-r06",
+      "date": "2020-01-30",
+      "odometer": 67761,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-032-r07",
+      "date": "2020-06-09",
+      "odometer": 74389,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-032-r08",
+      "date": "2020-11-26",
+      "odometer": 82833,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-032-r09",
+      "date": "2021-02-19",
+      "odometer": 85453,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-032-r10",
+      "date": "2021-08-12",
+      "odometer": 92738,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-032-r11",
+      "date": "2021-10-27",
+      "odometer": 95814,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     }
+    ]
+   },
+   "labels": []
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-033",
+    "records": [
+     {
+      "id": "SYN-033-r01",
+      "date": "2019-12-21",
+      "odometer": 77521,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-033-r02",
+      "date": "2020-03-12",
+      "odometer": 81187,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-033-r03",
+      "date": "2020-06-04",
+      "odometer": 84753,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-033-r04",
+      "date": "2020-10-15",
+      "odometer": 91805,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-033-r05",
+      "date": "2021-03-14",
+      "odometer": 100360,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-033-r06",
+      "date": "2021-06-03",
+      "odometer": 64496,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-033-r07",
+      "date": "2021-10-22",
+      "odometer": 111235,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-033-r08",
+      "date": "2022-04-03",
+      "odometer": 118196,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-033-r09",
+      "date": "2022-05-17",
+      "odometer": 119757,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-033-r10",
+      "date": "2022-11-11",
+      "odometer": 125781,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-033",
+     "recordId": "SYN-033-r06",
+     "kind": "unit_mismatch",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-034",
+    "records": [
+     {
+      "id": "SYN-034-r01",
+      "date": "2016-06-30",
+      "odometer": 53181,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-034-r02",
+      "date": "2016-12-17",
+      "odometer": 56807,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-034-r03",
+      "date": "2017-01-30",
+      "odometer": 58070,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-034-r04",
+      "date": "2017-04-26",
+      "odometer": 60382,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-034-r05",
+      "date": "2017-06-19",
+      "odometer": 47,
+      "unit": "km",
+      "source": "service",
+      "note": "Заміна панелі приладів. Показ старого одометра перед заміною: 60539 км, новий лічильник з 0."
+     },
+     {
+      "id": "SYN-034-r06",
+      "date": "2017-11-06",
+      "odometer": 3187,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-034-r07",
+      "date": "2018-01-18",
+      "odometer": 4363,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-034-r08",
+      "date": "2018-07-14",
+      "odometer": 7408,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-034-r09",
+      "date": "2018-12-12",
+      "odometer": 109337,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-034-r10",
+      "date": "2019-06-01",
+      "odometer": 14908,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-034-r11",
+      "date": "2019-10-27",
+      "odometer": 18096,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-034-r12",
+      "date": "2020-04-04",
+      "odometer": 22658,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-034",
+     "recordId": "SYN-034-r05",
+     "kind": "odometer_replaced",
+     "anomaly": false
+    },
+    {
+     "vehicleId": "SYN-034",
+     "recordId": "SYN-034-r09",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-035",
+    "records": [
+     {
+      "id": "SYN-035-r01",
+      "date": "2019-02-22",
+      "odometer": 74411,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-035-r02",
+      "date": "2019-04-07",
+      "odometer": 76401,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-035-r03",
+      "date": "2019-09-25",
+      "odometer": 83359,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-035-r04",
+      "date": "2019-12-19",
+      "odometer": 88203,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-035-r05",
+      "date": "2020-04-14",
+      "odometer": 93280,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-035-r06",
+      "date": "2020-08-19",
+      "odometer": 99794,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-035-r07",
+      "date": "2021-11-13",
+      "odometer": 99925,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-035-r08",
+      "date": "2022-05-03",
+      "odometer": 108250,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-035-r09",
+      "date": "2022-10-21",
+      "odometer": 114125,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-035-r10",
+      "date": "2023-02-28",
+      "odometer": 119789,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-035-r11",
+      "date": "2023-08-14",
+      "odometer": 127689,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-035-r12",
+      "date": "2023-12-24",
+      "odometer": 133920,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-035-r13",
+      "date": "2024-03-29",
+      "odometer": 138506,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-035-r14",
+      "date": "2024-06-17",
+      "odometer": 143037,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-035-r15",
+      "date": "2024-10-15",
+      "odometer": 150167,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-035-r16",
+      "date": "2024-12-19",
+      "odometer": 152599,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-035-r17",
+      "date": "2025-04-04",
+      "odometer": 1588563,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-035-r18",
+      "date": "2025-07-19",
+      "odometer": 164679,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-035",
+     "recordId": "SYN-035-r07",
+     "kind": "long_gap",
+     "anomaly": false
+    },
+    {
+     "vehicleId": "SYN-035",
+     "recordId": "SYN-035-r17",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-036",
+    "records": [
+     {
+      "id": "SYN-036-r01",
+      "date": "2016-09-22",
+      "odometer": 28030,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-036-r02",
+      "date": "2016-11-17",
+      "odometer": 30699,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-036-r03",
+      "date": "2017-03-30",
+      "odometer": 38192,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-036-r04",
+      "date": "2017-09-21",
+      "odometer": 462777,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-036-r05",
+      "date": "2017-10-25",
+      "odometer": 48053,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-036-r06",
+      "date": "2017-12-19",
+      "odometer": 50508,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-036-r07",
+      "date": "2018-04-26",
+      "odometer": 54482,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-036-r08",
+      "date": "2018-07-16",
+      "odometer": 57320,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-036-r09",
+      "date": "2019-01-09",
+      "odometer": 28660,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-036-r10",
+      "date": "2019-06-26",
+      "odometer": 35665,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-036",
+     "recordId": "SYN-036-r04",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-036",
+     "recordId": "SYN-036-r09",
+     "kind": "rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-037",
+    "records": [
+     {
+      "id": "SYN-037-r01",
+      "date": "2018-08-09",
+      "odometer": 4157,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r02",
+      "date": "2018-11-17",
+      "odometer": 7006,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-037-r03",
+      "date": "2019-05-07",
+      "odometer": 10620,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r04",
+      "date": "2019-07-22",
+      "odometer": 12480,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-037-r05",
+      "date": "2019-10-06",
+      "odometer": 14163,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-037-r06",
+      "date": "2020-02-21",
+      "odometer": 18257,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-037-r07",
+      "date": "2020-06-19",
+      "odometer": 18979,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r08",
+      "date": "2020-09-16",
+      "odometer": 21512,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r09",
+      "date": "2020-12-21",
+      "odometer": 23728,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-037-r10",
+      "date": "2021-03-04",
+      "odometer": 25308,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-037-r11",
+      "date": "2021-04-13",
+      "odometer": 26288,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r12",
+      "date": "2021-08-28",
+      "odometer": 28898,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-037-r13",
+      "date": "2021-12-25",
+      "odometer": 31868,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r14",
+      "date": "2022-02-02",
+      "odometer": 32810,
+      "unit": "km",
+      "source": "service",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-037-r15",
+      "date": "2022-03-26",
+      "odometer": 33819,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r16",
+      "date": "2022-05-11",
+      "odometer": 34601,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-037-r17",
+      "date": "2022-07-22",
+      "odometer": 36507,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-037-r18",
+      "date": "2022-12-17",
+      "odometer": 40722,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-037",
+     "recordId": "SYN-037-r07",
+     "kind": "stealth_rollback",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-038",
+    "records": [
+     {
+      "id": "SYN-038-r01",
+      "date": "2019-10-15",
+      "odometer": 67370,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-038-r02",
+      "date": "2020-01-27",
+      "odometer": 69883,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-038-r03",
+      "date": "2020-05-19",
+      "odometer": 7422,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-038-r04",
+      "date": "2020-09-26",
+      "odometer": 79363,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-038-r05",
+      "date": "2021-01-22",
+      "odometer": 84079,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-038-r06",
+      "date": "2021-03-08",
+      "odometer": 8252,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-038-r07",
+      "date": "2021-08-08",
+      "odometer": 89779,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-038-r08",
+      "date": "2021-10-19",
+      "odometer": 92241,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-038-r09",
+      "date": "2021-12-31",
+      "odometer": 94470,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-038-r10",
+      "date": "2022-02-12",
+      "odometer": 95958,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-038-r11",
+      "date": "2022-07-09",
+      "odometer": 99676,
+      "unit": "km",
+      "source": "owner"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-038",
+     "recordId": "SYN-038-r03",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    },
+    {
+     "vehicleId": "SYN-038",
+     "recordId": "SYN-038-r06",
+     "kind": "typo_missing_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-039",
+    "records": [
+     {
+      "id": "SYN-039-r01",
+      "date": "2016-12-28",
+      "odometer": 24513,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-039-r02",
+      "date": "2017-04-12",
+      "odometer": 32046,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-039-r03",
+      "date": "2017-09-22",
+      "odometer": 39981,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-039-r04",
+      "date": "2017-11-16",
+      "odometer": 43881,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-039-r05",
+      "date": "2017-12-25",
+      "odometer": 46424,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-039-r06",
+      "date": "2018-03-13",
+      "odometer": 50254,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-039-r07",
+      "date": "2018-06-13",
+      "odometer": 55822,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-039-r08",
+      "date": "2018-10-04",
+      "odometer": 63549,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-039-r09",
+      "date": "2019-02-23",
+      "odometer": 744119,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-039-r10",
+      "date": "2019-03-30",
+      "odometer": 75785,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-039-r11",
+      "date": "2019-07-15",
+      "odometer": 81678,
+      "unit": "km",
+      "source": "inspection",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-039-r12",
+      "date": "2020-01-09",
+      "odometer": 89805,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-039-r13",
+      "date": "2020-05-03",
+      "odometer": 97812,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-039-r14",
+      "date": "2020-10-12",
+      "odometer": 109086,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "vehicleId": "SYN-039",
+     "recordId": "SYN-039-r09",
+     "kind": "typo_extra_digit",
+     "anomaly": true
+    }
+   ]
+  },
+  {
+   "history": {
+    "vehicleId": "SYN-040",
+    "records": [
+     {
+      "id": "SYN-040-r01",
+      "date": "2019-12-07",
+      "odometer": 53433,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-040-r02",
+      "date": "2020-01-16",
+      "odometer": 55800,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-040-r03",
+      "date": "2020-05-11",
+      "odometer": 62167,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-040-r04",
+      "date": "2020-07-11",
+      "odometer": 65351,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-040-r05",
+      "date": "2020-10-11",
+      "odometer": 71546,
+      "unit": "km",
+      "source": "service"
+     },
+     {
+      "id": "SYN-040-r06",
+      "date": "2021-03-23",
+      "odometer": 77868,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-040-r07",
+      "date": "2021-07-08",
+      "odometer": 82055,
+      "unit": "km",
+      "source": "inspection"
+     },
+     {
+      "id": "SYN-040-r08",
+      "date": "2021-09-06",
+      "odometer": 84724,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-040-r09",
+      "date": "2021-12-05",
+      "odometer": 88187,
+      "unit": "km",
+      "source": "owner",
+      "note": "Планове ТО, заміна оливи."
+     },
+     {
+      "id": "SYN-040-r10",
+      "date": "2022-03-10",
+      "odometer": 92117,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-040-r11",
+      "date": "2022-04-11",
+      "odometer": 93621,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-040-r12",
+      "date": "2022-07-19",
+      "odometer": 98455,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-040-r13",
+      "date": "2022-09-22",
+      "odometer": 101425,
+      "unit": "km",
+      "source": "owner"
+     },
+     {
+      "id": "SYN-040-r14",
+      "date": "2022-10-26",
+      "odometer": 102924,
+      "unit": "km",
+      "source": "inspection"
+     }
+    ]
+   },
+   "labels": []
+  }
+ ]
+}
