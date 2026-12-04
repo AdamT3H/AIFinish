@@ -106,6 +106,8 @@ function envOr(name: string, fallback: string): string {
 const LOCAL_BASE_URL: string = envOr('OLLAMA_BASE_URL', 'http://localhost:11434');
 const LOCAL_CHAT_ID: string = envOr('OLLAMA_MODEL', 'qwen3.5:4b');
 const LOCAL_EMBED_ID: string = envOr('OLLAMA_EMBED_MODEL', 'nomic-embed-text');
+// Верифікатор навмисно інша модель, ніж агент: брама не має перевіряти сама себе.
+const LOCAL_VERIFIER_ID: string = envOr('OLLAMA_VERIFIER_MODEL', 'qwen3:4b');
 
 const LOCAL_LIMITS = [
   'Локальний сервер не підтримує кешування префікса.',
@@ -209,6 +211,15 @@ export const CATALOG = {
     baseUrl: LOCAL_BASE_URL,
     notes: LOCAL_CHAT_LIMITS,
   },
+  'ollama-verifier': {
+    id: LOCAL_VERIFIER_ID,
+    provider: 'ollama',
+    inputPerMTok: 0,
+    outputPerMTok: 0,
+    pricingUrl: OLLAMA_LIBRARY,
+    baseUrl: LOCAL_BASE_URL,
+    notes: LOCAL_CHAT_LIMITS,
+  },
   'ollama-embed': {
     id: LOCAL_EMBED_ID,
     provider: 'ollama',
@@ -240,6 +251,14 @@ export const MODELS = {
   // ціною, скопійованою зі сторінки цін вендора, і переприв'яжи роль тут.
   embed: CATALOG['ollama-embed'],
 } as const satisfies Record<ModelRole, ModelSpec>;
+
+/**
+ * Моделі брам якості. Окремо від `MODELS`, бо ролі агента й брами різні за
+ * змістом: верифікатор мусить бути іншою моделлю, ніж та, яку він перевіряє.
+ */
+export const GATE_MODELS = {
+  verifier: CATALOG['ollama-verifier'],
+} as const satisfies Record<string, ModelSpec>;
 
 /** Опис моделі для ролі. Повертає широкий тип: частина полів може бути відсутня. */
 export function specFor(role: ModelRole): ModelSpec {

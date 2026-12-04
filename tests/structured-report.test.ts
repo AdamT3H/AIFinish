@@ -192,3 +192,42 @@ describe('OllamaChatClient — без мережі, з підміненим fetc
     expect(() => OllamaChatClient.fromRole('cheap')).toThrow(ChatClientError);
   });
 });
+
+describe('OllamaChatClient — інструменти і квота', () => {
+  it('передає інструменти й історію викликів, повертає toolCalls, think=false', async () => {
+    let body: Record<string, unknown> = {};
+    const fetchImpl = (async (_url: string, init?: RequestInit) => {
+      body = JSON.parse(String(init?.body)) as Record<string, unknown>;
+      return new Response(JSON.stringify({
+        message: { content: '', tool_calls: [{ function: { name: 'getMileageHistory', arguments: { vehicleId: 'V' } } }] },
+      }));
+    }) as typeof fetch;
+    const c = new OllamaChatClient({ baseUrl: 'http://x', model: 'm', fetchImpl });
+    const res = await c.chat({
+      messages: [
+        { role: 'assistant', content: '', toolCalls: [{ name: 'a', arguments: { q: 1 } }] },
+        { role: 'tool', toolName: 'a', content: '{"ok":true}' },
+      ],
+      tools: [{ name: 'getMileageHistory', description: 'd', parameters: { type: 'object' } }],
+    });
+    expect(res.toolCalls).toEqual([{ name: 'getMileageHistory', arguments: { vehicleId: 'V' } }]);
+    expect(body).toMatchObject({
+      think: false,
+      tools: [{ type: 'function', function: { name: 'getMileageHistory' } }],
+      messages: [
+        { role: 'assistant', tool_calls: [{ function: { name: 'a', arguments: { q: 1 } } }] },
+        { role: 'tool', tool_name: 'a', content: '{"ok":true}' },
+      ],
+    });
+  });
+
+  it('HTTP 429 → ChatClientError kind quota; callStructured → quota_exhausted', async () => {
+    const c = new OllamaChatClient({
+      baseUrl: 'http://x', model: 'm',
+      fetchImpl: (async () => new Response('rate limited', { status: 429 })) as typeof fetch,
+    });
+    await expect(c.chat({ messages: [] })).rejects.toMatchObject({ kind: 'quota' });
+    const r = await callStructured({ client: c, messages: [], schema: MileageReportSchema });
+    expect(r).toMatchObject({ ok: false, error: { code: 'quota_exhausted' } });
+  });
+});

@@ -23,7 +23,7 @@ export interface StructuredCallOptions<T> {
 }
 
 export interface StructuredCallError {
-  readonly code: 'invalid_model_output' | 'model_unavailable';
+  readonly code: 'invalid_model_output' | 'model_unavailable' | 'quota_exhausted';
   readonly message: string;
   readonly attempts: number;
   readonly issues: readonly string[];
@@ -74,10 +74,11 @@ export async function callStructured<T>(options: StructuredCallOptions<T>): Prom
       usage = addUsage(usage, res.usage);
       content = res.content;
     } catch (e) {
-      const message = e instanceof ChatClientError || e instanceof Error ? e.message : String(e);
+      const message = e instanceof Error ? e.message : String(e);
+      const code = e instanceof ChatClientError && e.kind === 'quota' ? 'quota_exhausted' : 'model_unavailable';
       return {
         ok: false,
-        error: { code: 'model_unavailable', message, attempts: attempt, issues: [] },
+        error: { code, message, attempts: attempt, issues: [] },
         usage,
       };
     }

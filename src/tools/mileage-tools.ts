@@ -10,7 +10,7 @@ import type { MileageHistory, MileageRecord } from '../mileage/schema';
 import type { MileageStore } from '../store/types';
 
 export interface ToolError {
-  readonly code: 'invalid_args' | 'not_found' | 'duplicate_id' | 'internal';
+  readonly code: 'invalid_args' | 'not_found' | 'duplicate_id' | 'internal' | 'forbidden' | 'unknown_tool';
   readonly message: string;
 }
 

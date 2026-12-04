@@ -20,7 +20,9 @@
     "log:import": "tsx scripts/transcript-to-jsonl.ts",
     "analyze": "tsx src/cli/analyze.ts",
     "gen:data": "tsx scripts/gen-data.ts",
-    "eval:baseline": "tsx evals/run-baseline.ts"
+    "eval:baseline": "tsx evals/run-baseline.ts",
+    "agent": "tsx src/cli/agent.ts",
+    "eval:system": "tsx evals/run-system.ts"
   },
   "dependencies": {
     "next": "^16.3.4",
