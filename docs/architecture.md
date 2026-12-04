@@ -23,7 +23,7 @@ flowchart LR
   analyzeHistory -->|підказки| detectBaseline
   analyzeHistory --> callStructured
   callStructured -->|ChatRequest + JSON Schema| OllamaChatClient
-  OllamaChatClient -->|HTTP /api/chat| ollama[("Ollama<br/>MODELS.local")]
+  OllamaChatClient -->|HTTP /api/chat| ollama[("Ollama — зовнішній сервер<br/>модель ролі local з MODELS")]
   ollama -->|текст моделі<br/>(недовірений)| callStructured
   callStructured -->|zod| MileageReportSchema
   callStructured -->|посилання| checkReportReferences
