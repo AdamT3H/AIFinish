@@ -1,0 +1,4 @@
+{ "vehicleId": "BAD-002", "records": [
+  { "id": "r01", "date": "2023-01-10", "odometer": 50000, "unit": "km", "source": "owner" },
+  { "id": "r01", "date": "2023-06-10", "odometer": 55000, "unit": "km", "source": "owner" }
+] }

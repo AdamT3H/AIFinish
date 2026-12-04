@@ -32,10 +32,20 @@ export interface TokenUsage {
   readonly outputTokens: number;
 }
 
+/** Токени так, як їх повідомив провайдер; `null` — не повідомлено (а не 0). */
+export interface ReportedUsage {
+  readonly inputTokens: number | null;
+  readonly outputTokens: number | null;
+  readonly cachedInputTokens: number | null;
+}
+
 export interface ChatResponse {
   readonly content: string;
   readonly toolCalls?: readonly ToolCall[];
+  /** Для бюджету: неповідомлене рахується як 0. */
   readonly usage: TokenUsage;
+  /** Для трас: як повідомив провайдер. */
+  readonly reported?: ReportedUsage;
 }
 
 /** Мінімальний контракт до будь-якої моделі. У тестах — фейк без мережі. */

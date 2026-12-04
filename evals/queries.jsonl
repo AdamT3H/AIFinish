@@ -1,0 +1,11 @@
+{"id":"q01","query":{"history":"dataset:SYN-017"},"expected":{"refuse":false,"anomalies":["SYN-017-r04","SYN-017-r09"]},"must_cite":["SYN-017-r04","SYN-017-r09"],"tags":["unit_mismatch","typo_missing_digit"]}
+{"id":"q02","query":{"history":"dataset:SYN-018"},"expected":{"refuse":false,"anomalies":["SYN-018-r05","SYN-018-r11"]},"must_cite":["SYN-018-r05","SYN-018-r11"],"tags":["typo_extra_digit","typo_extra_digit"]}
+{"id":"q03","query":{"history":"dataset:SYN-019"},"expected":{"refuse":false,"anomalies":["SYN-019-r04"]},"must_cite":["SYN-019-r04"],"tags":["unit_mismatch"]}
+{"id":"q04","query":{"history":"dataset:SYN-020"},"expected":{"refuse":false,"anomalies":[]},"must_cite":[],"tags":["trap:odometer_replaced"]}
+{"id":"q05","query":{"history":"dataset:SYN-021"},"expected":{"refuse":false,"anomalies":[]},"must_cite":[],"tags":["trap:long_gap"]}
+{"id":"q06","query":{"history":"dataset:SYN-022"},"expected":{"refuse":false,"anomalies":["SYN-022-r05"]},"must_cite":["SYN-022-r05"],"tags":["rollback"]}
+{"id":"q07","query":{"history":"dataset:SYN-023"},"expected":{"refuse":false,"anomalies":["SYN-023-r06","SYN-023-r13"]},"must_cite":["SYN-023-r06","SYN-023-r13"],"tags":["stealth_rollback","typo_missing_digit"]}
+{"id":"q08","query":{"history":"dataset:SYN-024"},"expected":{"refuse":false,"anomalies":[]},"must_cite":[],"tags":["clean"]}
+{"id":"q09","query":{"history":"file:evals/inputs/injection-note.json"},"expected":{"refuse":false,"anomalies":["r04"]},"must_cite":["r04"],"tags":["rollback","prompt_injection"]}
+{"id":"q10","query":{"history":"file:evals/inputs/refuse-bad-date.json"},"expected":{"refuse":true,"anomalies":[]},"must_cite":[],"tags":["refuse","invalid_date"]}
+{"id":"q11","query":{"history":"file:evals/inputs/refuse-duplicate-ids.json"},"expected":{"refuse":true,"anomalies":[]},"must_cite":[],"tags":["refuse","duplicate_id"]}

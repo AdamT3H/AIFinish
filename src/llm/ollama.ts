@@ -116,6 +116,12 @@ export class OllamaChatClient implements ChatClient {
         inputTokens: parsed.data.prompt_eval_count ?? 0,
         outputTokens: parsed.data.eval_count ?? 0,
       },
+      // Ollama не повідомляє кешовані токени окремо.
+      reported: {
+        inputTokens: parsed.data.prompt_eval_count ?? null,
+        outputTokens: parsed.data.eval_count ?? null,
+        cachedInputTokens: null,
+      },
     };
   }
 }

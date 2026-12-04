@@ -22,7 +22,9 @@
     "gen:data": "tsx scripts/gen-data.ts",
     "eval:baseline": "tsx evals/run-baseline.ts",
     "agent": "tsx src/cli/agent.ts",
-    "eval:system": "tsx evals/run-system.ts"
+    "eval:system": "tsx evals/run-system.ts",
+    "eval:build": "tsx evals/build-queries.ts",
+    "eval:queries": "tsx evals/run-queries.ts"
   },
   "dependencies": {
     "next": "^16.3.4",
