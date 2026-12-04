@@ -73,8 +73,12 @@
 
 ## Наскрізний сценарій
 
+Потрібно: Node.js ≥ 22.12 і git; для прогонів із моделлю — [Ollama](https://ollama.com).
+
 ```bash
+git clone https://github.com/AdamT3H/AIFinish.git && cd AIFinish
 npm ci
+npm test                                                            # 134 тести, без мережі
 ollama pull qwen3.5:4b && ollama pull qwen3:4b && ollama serve     # один раз, в окремому терміналі
 npm run agent -- data/samples/vehicle-demo.json --add r11,2024-09-01,31880 --trace run.jsonl
 ```
