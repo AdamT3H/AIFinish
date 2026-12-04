@@ -169,7 +169,12 @@ describe('OllamaChatClient — без мережі, з підміненим fetc
     }) as typeof fetch;
     const c = new OllamaChatClient({ baseUrl: 'http://ollama.test/', model: 'm', fetchImpl });
     const res = await c.chat({ messages: [{ role: 'user', content: 'hi' }], jsonSchema: { type: 'object' } });
-    expect(res).toEqual({ content: '{}', usage: { inputTokens: 7, outputTokens: 3 } });
+    expect(res).toEqual({
+      content: '{}',
+      usage: { inputTokens: 7, outputTokens: 3 },
+      // для трас: Ollama не повідомляє кешовані токени — null, а не 0
+      reported: { inputTokens: 7, outputTokens: 3, cachedInputTokens: null },
+    });
     expect(sent?.url).toBe('http://ollama.test/api/chat');
     expect(sent?.body).toMatchObject({ model: 'm', stream: false, format: { type: 'object' }, options: { temperature: 0 } });
   });
