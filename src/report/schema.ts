@@ -44,8 +44,12 @@ export function checkReportReferences(report: MileageReport, history: MileageHis
       if (!ids.has(id)) problems.push(`anomalies.${i}.evidenceRecordIds.${j}: запису "${id}" немає в історії`);
     });
   });
+  const flagged = new Set(report.anomalies.map((a) => a.recordId));
   report.explainedEvents.forEach((e, i) => {
     if (!ids.has(e.recordId)) problems.push(`explainedEvents.${i}.recordId: запису "${e.recordId}" немає в історії`);
+    if (flagged.has(e.recordId)) {
+      problems.push(`запис "${e.recordId}" є і в anomalies, і в explainedEvents — обери одне`);
+    }
   });
   return problems;
 }

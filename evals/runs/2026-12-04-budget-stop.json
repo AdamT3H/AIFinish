@@ -1,0 +1,15 @@
+{
+  "stopReason": "token_budget",
+  "agentModel": "qwen3.5:4b",
+  "budget": {
+    "maxSteps": 8,
+    "maxTokens": 1500,
+    "maxWallMs": 300000
+  },
+  "steps": 2,
+  "agentUsage": {
+    "inputTokens": 2169,
+    "outputTokens": 127
+  },
+  "elapsedMs": 44704
+}

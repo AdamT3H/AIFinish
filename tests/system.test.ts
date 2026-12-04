@@ -10,7 +10,7 @@ import type { AgentCliIo } from '../src/cli/agent';
 import { ChatClientError } from '../src/llm/types';
 import { MAX_FILE_BYTES, parseHistoryFile } from '../src/mileage/schema';
 import type { MileageReport } from '../src/report/schema';
-import { verifyReport } from '../src/verifier/verify-report';
+import { isSupported, verifyReport } from '../src/verifier/verify-report';
 import { call, ScriptedClient } from './helpers/scripted-client';
 
 const DEMO = readFileSync('data/samples/vehicle-demo.json', 'utf8');
@@ -28,8 +28,22 @@ const REPORT: MileageReport = {
   explainedEvents: [],
   summary: 'Дві підозрілі зміни.',
 };
-const yes = JSON.stringify({ supported: true, reason: 'показ випадає' });
-const no = JSON.stringify({ supported: false, reason: 'задокументована заміна одометра' });
+const verdict = (v: Partial<Record<'documentedReplacement' | 'longGapLowDriving' | 'readingInconsistent', boolean>>, reason: string) =>
+  JSON.stringify({ documentedReplacement: false, longGapLowDriving: false, readingInconsistent: true, ...v, reason });
+const yes = verdict({}, 'показ випадає');
+const no = verdict({ documentedReplacement: true }, 'задокументована заміна одометра');
+
+describe('isSupported — рішення приймає код, не модель', () => {
+  const base = { documentedReplacement: false, longGapLowDriving: false, readingInconsistent: true, reason: '' };
+  it.each([
+    [{}, true],
+    [{ readingInconsistent: false }, false],
+    [{ documentedReplacement: true }, false],
+    [{ longGapLowDriving: true }, false],
+  ])('%j → %s', (patch, expected) => {
+    expect(isSupported({ ...base, ...patch })).toBe(expected);
+  });
+});
 
 describe('verifyReport — брама на іншій моделі', () => {
   it('підтверджене лишається, непідтверджене — у rejected', async () => {

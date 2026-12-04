@@ -19,13 +19,17 @@ import { checkVehicle } from '../src/pipeline/check-vehicle';
 import type { LabeledDataset } from '../src/synthetic/generate';
 
 const DATASET_PATH = 'data/synthetic/dataset.json';
-const REPORT_PATH = 'evals/reports/system.md';
+const DEFAULT_REPORT_PATH = 'evals/reports/system.md';
 
 const limitArg = process.argv.indexOf('--limit');
 const limit = limitArg > -1 ? Number(process.argv[limitArg + 1]) : 16;
+const offsetArg = process.argv.indexOf('--offset');
+const offset = offsetArg > -1 ? Number(process.argv[offsetArg + 1]) : 0;
+const reportArg = process.argv.indexOf('--out');
 
 const dataset = JSON.parse(await readFile(DATASET_PATH, 'utf8')) as LabeledDataset;
-const items = dataset.histories.slice(0, limit);
+const items = dataset.histories.slice(offset, offset + limit);
+const REPORT_PATH = reportArg > -1 ? (process.argv[reportArg + 1] ?? DEFAULT_REPORT_PATH) : DEFAULT_REPORT_PATH;
 const labels = items.flatMap((h) => h.labels);
 
 const agentClient = OllamaChatClient.fromRole('local');
@@ -85,9 +89,9 @@ const report = `# Вимір системи — три компоненти
 
 - **Дата:** ${new Date().toISOString().slice(0, 10)}
 - **Коміт коду:** \`${commit}\`
-- **Набір:** перші ${n} історій \`${DATASET_PATH}\` (${labels.filter((l) => l.anomaly).length} аномалій, ${labels.filter((l) => !l.anomaly).length} пасток)
+- **Набір:** історії ${offset + 1}–${offset + n} \`${DATASET_PATH}\` (${labels.filter((l) => l.anomaly).length} аномалій, ${labels.filter((l) => !l.anomaly).length} пасток)
 - **Моделі:** агент \`${agentClient.model}\`, верифікатор \`${verifierClient.model}\` (локально, Ollama, think=false)
-- **Команда:** \`npm run eval:system -- --limit ${n}\`
+- **Команда:** \`npm run eval:system -- --offset ${offset} --limit ${n} --out ${REPORT_PATH}\`
 
 ## Число кожного компонента
 

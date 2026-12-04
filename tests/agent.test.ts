@@ -72,6 +72,14 @@ describe('відмови — кожна як результат, а не пад�
     expect(errors[1]).toContain('запису "zzz" немає в історії');
   });
 
+  it('запис і в anomalies, і в explainedEvents → помилка, модель обирає одне', async () => {
+    const both = { ...REPORT, explainedEvents: [{ recordId: 'b', explanation: 'заміна' }] };
+    const client = new ScriptedClient([call('submitReport', both), call('submitReport', REPORT)]);
+    const r = await agent(client, await store());
+    expect(r.trace[1]).toMatchObject({ ok: false, error: expect.stringContaining('і в anomalies, і в explainedEvents') });
+    expect(r.stopReason).toBe('completed');
+  });
+
   it('інструмент упав (сховище кинуло виняток) → internal як результат, цикл триває', async () => {
     const broken: MileageStore = {
       get: () => Promise.reject(new Error('база недоступна')),

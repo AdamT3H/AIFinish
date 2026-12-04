@@ -1,0 +1,5 @@
+{"type":"model","step":1,"ms":24937,"usage":{"inputTokens":1015,"outputTokens":92},"toolCalls":["addMileageRecord"],"text":""}
+{"type":"tool","step":1,"ms":12,"tool":"addMileageRecord","ok":true}
+{"type":"model","step":2,"ms":19737,"usage":{"inputTokens":1154,"outputTokens":35},"toolCalls":["getMileageHistory"],"text":""}
+{"type":"tool","step":2,"ms":17,"tool":"getMileageHistory","ok":true}
+{"type":"stop","step":2,"reason":"token_budget","usage":{"inputTokens":2169,"outputTokens":127},"elapsedMs":44704,"detail":"2296 / 1500 токенів"}
