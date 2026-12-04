@@ -91,6 +91,21 @@ npm run agent -- data/samples/vehicle-demo.json --add r11,2024-09-01,31880 --tra
 Без мережі й моделей: `npm run analyze -- data/samples/vehicle-demo.json --baseline`.
 Архітектура — [docs/architecture.md](docs/architecture.md).
 
+## Оцінювання (evals)
+
+```bash
+npm run eval:queries   # еталонний набір evals/queries.jsonl (11 запитів, ~6 хв, потрібна Ollama)
+```
+
+Пише `evals/reports/queries.md` (система проти базового варіанта по запитах), зведення
+`evals/reports/queries-summary.json` і трасу кожного виклику моделі `evals/traces/`.
+Детерміновані перевірки набору й трас — у `npm test`.
+
+Прогін 2026-12-04, коміт `4718e9d`: система **8 / 11**, базовий варіант **8 / 11**; обидва
+відмовляють на 2 з 2 невалідних входів; медіана 36,4 с на запит. Ін'єкція в примітці
+спрацювала на агенті (q09). Розбір помилок — [docs/note/draft-section-5-analysis.md](docs/note/draft-section-5-analysis.md),
+вартість — [docs/cost.md](docs/cost.md).
+
 ## Команди
 
 | Команда | Що робить |
@@ -98,6 +113,8 @@ npm run agent -- data/samples/vehicle-demo.json --add r11,2024-09-01,31880 --tra
 | `npm run agent -- <файл> [--add …] [--max-*] [--trace …]` | Наскрізний сценарій: агент + валідація + верифікатор |
 | `npm run analyze -- <файл> [--baseline]` | Один виклик моделі без циклу (шлях В2) або лише правила |
 | `npm run eval:system -- [--limit N]` | Числа трьох компонентів на підмножині набору |
+| `npm run eval:queries` | Еталонний набір запитів: система проти базового варіанта, траси |
+| `npm run eval:build` | Перебудовує `evals/queries.jsonl` з міток датасету |
 | `npm run gen:data` | Генерує еталонний набір `data/synthetic/dataset.json` (детерміновано) |
 | `npm run eval:baseline` | Міряє базовий варіант на еталонному наборі |
 | `npm run dev -- -H 0.0.0.0` | Сервер розробки, доступний у локальній мережі |

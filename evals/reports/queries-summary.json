@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04",
+  "commit": "4718e9d",
+  "queries": 11,
+  "systemPassed": 8,
+  "baselinePassed": 8,
+  "refusalQueries": 2,
+  "refusalsCorrect": 2,
+  "medianLatencyMs": 36432,
+  "totalLatencyMs": 352641,
+  "modelCalls": 31,
+  "agentCalls": 21,
+  "verifierCalls": 10,
+  "inputTokens": 39565,
+  "outputTokens": 4590,
+  "agentInputTokens": 32995,
+  "agentOutputTokens": 3977,
+  "cachedInputTokens": "не повідомлено",
+  "failedCalls": 0,
+  "tracePath": "evals/traces/queries-2026-12-04.jsonl"
+}
